@@ -1,0 +1,110 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('/images/image1.jpg');
+    background-size: repeted; 
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    position: relative;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 15px 30px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.nav-logo img {
+    width: 30px;
+    height: 30px;
+    vertical-align: middle;
+}
+
+.nav-links {
+    float: right;
+}
+
+.nav-links a {
+    color: #333;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    display: inline-block;
+    border-radius: 20px;
+    transition: all 0.3s;
+}
+
+.nav-links a:hover {
+    color: white;
+    background-color: purple;
+}
+
+.details-box {
+    background-color: rgba(255, 255, 255, 0.95);
+    width: 90%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); 
+    text-align: center;
+}
+
+.details-box h2 {
+    margin-top: 0;
+    color: #333;
+    font-size: 24px;
+}
+
+.details-box img {
+    width: 80%;
+    max-height: 250px;
+    object-fit: contain;
+    border-radius: 10px;
+    margin: 15px 0;
+    border: 2px solid #eee;
+}
+
+.specs {
+    margin: 20px 0;
+    text-align: left;
+    background: rgba(255, 240, 255, 0.4);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.specs p {
+    margin: 8px 0;
+    font-size: 16px;
+    color: #444;
+}
+
+.whatsapp-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background-color: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.whatsapp-btn:hover {
+    background-color: #128C7E;
+    transform: scale(1.05);
+}
