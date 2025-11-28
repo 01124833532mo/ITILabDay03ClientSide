@@ -45,8 +45,8 @@ body {
 }
 
 .nav-links a:hover {
-    color: white;
-    background-color: purple;
+    color: purple;
+    text-decoration: underline;
 }
 
 .details-box {
@@ -59,7 +59,6 @@ body {
     position: absolute;
     top: 50%;
     left: 50%;
-    transform: translate(-50%, -50%); 
     text-align: center;
 }
 
@@ -108,3 +107,12 @@ body {
     background-color: #128C7E;
     transform: scale(1.05);
 }
+
+
+
+    .container{
+        width:75% ;
+        height: 30%;
+        float:left;
+        
+    }

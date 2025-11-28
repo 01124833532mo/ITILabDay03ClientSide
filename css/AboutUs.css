@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('/images/image1.jpg');
+    background-size: repeted; 
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    position: relative;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 15px 30px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.nav-logo img {
+    width: 30px;
+    height: 30px;
+    vertical-align: middle;
+}
+
+.nav-links {
+    float: right;
+}
+
+.nav-links a {
+    color: #333;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    display: inline-block;
+    border-radius: 20px;
+}
+
+.nav-links a:hover {
+    color: purple;
+    text-decoration: underline;
+}
+
+/* About Us Content Box */
+.box-content {
+    width: 70%;
+    max-width: 600px;
+    background-color: #e091e0; 
+    padding: 30px;
+    border-radius: 20px;
+    position: absolute;
+    top: 30%;
+    left: 60%;
+
+    text-align: center;
+}
+
+.box-content h3 {
+    margin-top: 0;
+    color: white;
+    font-size: 28px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+.box-content p {
+    color: white;
+    line-height: 1.6;
+    margin: 0;
+    font-size: 16px;
+}
+
+/* Logos Container */
+.container {
+    position: absolute;
+    top: 80%; 
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    width: 90%;
+    max-width: 600px;
+}
+
+.container .item {
+    display: inline-block;
+    margin: 0 15px;
+    width: 120px;
+    height: 120px;
+    background: white;
+    border-radius: 15px;
+    padding: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    vertical-align: middle;
+}
+
+.container .item img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+
+.footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: #b37cd4;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 14px;
+}
